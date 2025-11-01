@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Η σελίδα μου με καρτέλες</title>
+<style>
+    body {
+        font-family: Arial;
+        background-color: #181818; /* σκούρο αλλά ορατό */
+        color: #f2f2f2;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    .tabs {
+        display: flex;
+        justify-content: center;
+        background-color: #222222;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+
+    .tab-button {
+        background: none;
+        border: none;
+        color: #ccc;
+        padding: 15px 25px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .tab-button:hover, .tab-button.active {
+        color: #00ccff;
+        border-bottom: 3px solid #00ccff;
+    }
+
+    .tab-content {
+        display: none;
+        padding: 50px 20px;
+    }
+
+    .tab-content.active {
+        display: block;
+    }
+
+    img {
+        border-radius: 12px;
+        margin-top: 20px;
+        max-width: 300px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.7);
+    }
+
+    p {
+        line-height: 1.6;
+    }
+</style>
+</head>
+<body>
+
+    <div class="tabs">
+        <button class="tab-button active" onclick="openTab('home', this)">Αρχική</button>
+        <button class="tab-button" onclick="openTab('about', this)">Σχετικά</button>
+        <button class="tab-button" onclick="openTab('contact', this)">Επικοινωνία</button>
+        <button class="tab-button" onclick="openTab('support', this)">Υποστήριξη</button>
+    </div>
+
+    <div id="home" class="tab-content active">
+        <h1>Καλώς ήρθες στην ιστοσελίδα μου!</h1>
+        <p>Αυτή είναι η αρχική καρτέλα.</p>
+    </div>
+
+    <div id="about" class="tab-content">
+        <h1>Σχετικά με εμένα</h1>
+        <p<παρακαλω εκανα αυτην την ιστοσελιδα για να εχω διασημο παιχνιδι/p>
+    </div>
+
+    <div id="contact" class="tab-content">
+        <h1>Επικοινωνία</h1>
+        <p>Μπορείς να με βρεις στο email: jim.tsiap1619@gmail.com</p>
+    </div>
+
+    <div id="support" class="tab-content">
+        <h1>Υποστήριξη</h1>
+        <p>Πως να μπεις στο παιχνίδι μου στο Roblox:</p>
+        <p>Βήμα 1: Μπες στο Roblox</p>
+        <p>Βήμα 2: Πάτα το More και μετά Communities</p>
+        <p>Βήμα 3: Πάτα See More και μετά Roblox Gamers and Robux Team</p>
+        <p>Βήμα 4: Πάτησε Free Admin for All και κάνε Donate 100 Robux για υποστήριξη</p>
+        <p> ή πατα το link https://www.roblox.com/communities/35881300/Roblox-Gamers-and-Robux-Team#!/about</p>
+    </div>
+
+
+<script>
+function openTab(tabName, el) {
+    let tabs = document.getElementsByClassName("tab-content");
+    let buttons = document.getElementsByClassName("tab-button");
+
+    for (let i = 0; i < tabs.length; i++) {
+        tabs[i].classList.remove("active");
+        buttons[i].classList.remove("active");
+    }
+
+    document.getElementById(tabName).classList.add("active");
+    el.classList.add("active");
+}
+</script>
+
+</body>
+</html>
